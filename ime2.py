@@ -86,6 +86,8 @@ def call_ollama(prompt, model="phi4:latest", max_retries=3):
     
     raise Exception("Failed to get response from Ollama after multiple attempts")
 
+
+# Prompt is important to ensure diagnosed conditions are extracted correctly
 def call_diagnostic_ollama(text, model="phi4:latest", max_retries=3):
     """
     Specialized call to Ollama to extract diagnosed conditions with single consistent call
